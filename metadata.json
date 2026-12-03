@@ -1,0 +1,6 @@
+{
+  "name": "Career Compass",
+  "description": "Find your career direction, assess skill gaps, explore free resources and YouTube video lectures, read career guides, and submit payment verification for premium roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
